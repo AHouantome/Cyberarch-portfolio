@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-labelledby="title desc">
+<title id="title">AWS EC2 secure website lab architecture</title><desc id="desc">Users connect through Cloudflare DNS, CDN and HTTPS to the AWS EC2 security group and Amazon Linux Apache web server. Diagram reconstructed from the completed lab documentation, not a live system.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1927"/><stop offset="1" stop-color="#112b38"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#29485a" stroke-width="1" opacity=".45"/></pattern><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8Z" fill="#69dfcb"/></marker></defs>
+<rect width="960" height="490" rx="18" fill="url(#bg)"/><rect width="960" height="490" rx="18" fill="url(#grid)" opacity=".65"/>
+<g font-family="system-ui,sans-serif"><text x="36" y="52" fill="#69dfcb" font-size="17" letter-spacing="2" font-weight="700">CLOUD SECURITY · LAB ARCHITECTURE</text><text x="36" y="87" fill="#edf5fa" font-size="27" font-weight="700">Secure web infrastructure</text>
+<g stroke="#416174" stroke-width="2" fill="#122638"><rect x="38" y="155" width="190" height="172" rx="15"/><rect x="292" y="155" width="240" height="172" rx="15"/><rect x="605" y="135" width="315" height="212" rx="15" stroke="#69dfcb"/></g>
+<g fill="#9ac9fe" font-size="15" letter-spacing="1.2" font-weight="700"><text x="56" y="190">01 · CLIENT</text><text x="312" y="190">02 · EDGE</text><text x="625" y="170">03 · AWS EC2</text></g>
+<g fill="#edf5fa" font-size="23" font-weight="700"><text x="56" y="230">Visitor</text><text x="312" y="230">Cloudflare</text><text x="625" y="210">Security group</text></g>
+<g fill="#b0c5d6" font-size="17"><text x="56" y="263">HTTPS access</text><text x="312" y="263">DNS · CDN · TLS</text><text x="312" y="293">Reverse proxy</text></g>
+<rect x="625" y="230" width="275" height="96" rx="10" fill="#173f40" stroke="#3b7776"/><text x="642" y="266" fill="#edf5fa" font-size="20" font-weight="700">Amazon Linux</text><text x="642" y="297" fill="#b0c5d6" font-size="17">Apache HTTP Server</text>
+<g stroke="#69dfcb" stroke-width="3" marker-end="url(#arrow)"><path d="M231 240H280"/><path d="M535 240H592"/></g>
+<text x="36" y="420" font-size="17" fill="#b0c5d6">Diagram based on documented deployment · Historical lab, not a live AWS endpoint.</text></g></svg>
